@@ -1,0 +1,27 @@
+/******************************************************************************
+*@file    example_gps.h
+*@brief   example of gps operation
+*
+*  ---------------------------------------------------------------------------
+*
+*  Copyright (c) 2018 Quectel Technologies, Inc.
+*  All Rights Reserved.
+*  Confidential and Proprietary - Quectel Technologies, Inc.
+*  ---------------------------------------------------------------------------
+*******************************************************************************/
+#ifndef __EXAMPLE_TEST_H__
+#define __EXAMPLE_TEST_H__
+
+#if defined(__EXAMPLE_GPS__)
+
+#ifdef __cplusplus
+extern "C" {
+#endif
+
+#ifdef __cplusplus
+}
+#endif
+#endif /*__EXAMPLE_GPS__*/
+
+#endif /*__EXAMPLE_GPS_H__*/
+
